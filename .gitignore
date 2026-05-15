@@ -1,0 +1,5 @@
+memo.md
+prompts.md
+*.zip
+__pycache__/
+.ipynb_checkpoints/
